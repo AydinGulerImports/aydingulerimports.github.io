@@ -132,7 +132,7 @@ body {
 .General-Schedule {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;   /* was: center */
+  align-items: flex-start;  
 }
 
 .caveat {
@@ -178,9 +178,7 @@ body {
   .Main-Bar li {
     margin-right: 0;          /* was 5rem; gap handles spacing now */
   }
-}
 
-@media (max-width: 768px) {
   .Calendar {
     grid-template-columns: minmax(0, 1fr);   /* one column */
   }
@@ -192,5 +190,19 @@ body {
 
   .Calendar h2 {
     width: auto;                             /* was 20rem */
+  }
+
+  .Biography {
+    grid-template-columns: minmax(0, 1fr);  /* text above, photo below */
+    gap: 1rem;
+  }
+
+  .Biography h2 {
+    width: auto;            /* was 20rem */
+  }
+
+  .Biography .section-photo {
+    height: auto;           /* was 22rem, avoids empty space around the photo */
+    max-height: 22rem;
   }
 }

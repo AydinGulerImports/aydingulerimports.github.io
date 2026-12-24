@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aydin Guler Imports</title>
+    <link rel="stylesheet" href="static/styles/styles.css" />
+    <link rel="stylesheet" href="static/styles/carousel.css" />
+    <link rel="stylesheet" href="static/styles/overlay.css" />
+    <link rel="stylesheet" href="static/styles/photostack.css" />
+    <script src="static/scripts/carousel.js" defer></script>
+    <script src="static/scripts/photostack.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Thasadith:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="Main-Bar">
+      <div class="title-card">
+        <h1> Aydin Guler </h1>
+        <div class="sub-title-card">
+          <h1>Imp</h1>
+          <img src="static/photos/ringicon1.png" alt="Aydin Guler Imports Logo" class="logo">
+          <h1>rts</h1>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#Bio">Biography</a></li>
+          <li><a href="#Merch">Merchandise</a></li>
+          <li><a href="#Cal">Calendar</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="photo-carousel">
+      <div class="carousel-window">
+        <div class="carousel-track">
+          <img src="static/photos/Aydin-front.jpg" alt="Rotating carousel image: Aydin Guler, standing happily behind jewelry stand.">
+          <img src="/static/photos/present-side.jpg" alt="Description of photo 2">
+          <img src="static/photos/present-nevin.jpg" alt="Rotating carousel image: Daughter of Aydin, Nevin, standing produly behind jewelry stand.">
+          <img src="static/photos/chunk-front.jpg" alt="Rotating carousel image: Trays of chunky rings">
+        </div>
+      </div>
+
+      <button class="carousel-btn prev" aria-label="Previous photo">&#10094;</button>
+      <button class="carousel-btn next" aria-label="Next photo">&#10095;</button>
+
+      <div class="carousel-dots"></div>
+    </div>
+
+    <div class="Big-Parent">
+      <div class="Biography" id="Bio">
+        <div class="text-card">
+          <h2> Grown in Istanbul<br/> Rooted in NYC </h2>
+          <p class="paragraph-content">
+            Growing up, working in the Grand Bazaar of Istanbul in the 90s, Aydin has the heart of a vendedor!
+            Aydin Guler has worked at various NYC flea markets for the better part of 20 years, originally starting with Turkish ceramics and eventually finding his passion and specialty in silver rings. Aydin values the quality of his merchandise and the smiles on his client’s faces as he jokes, talks with them, and learns their story.
+          </p>
+        </div>
+        <div class="photo-card">
+          <img src="/static/photos/longtimeago.jpg" alt="Aydin as a young man posing with a friend in front of a jewelry stand in the Grand Bazaar in Istanbul." class="section-photo">
+          <p class="photo-subtitle"><em>Aydin (pictured on the left) in front of a stand in Istanbul's Grand Bazaar.</em></p>
+        </div>  
+      </div>
+
+      <div class="Merchandise" id="Merch">
+        <!--It would be nice instead of one image, there were many images that would flip through automatically like a deck of cards. This way we can maintain screen realestate while still communicating all of the merchandise available.-->
+         <div class="photo-stack" id="merchStack">
+          <img src="/static/photos/side5.jpg" alt="Silver ring">
+          <img src="/static/photos/ladies2.jpg" alt="Gold plated ring">
+          <img src="/static/photos/ladies1.jpg" alt="Gold plated ring">
+          <img src="/static/photos/chunky-birdseye.jpg" alt="Sterling silver ring">
+          <img src="/static/photos/hand2.jpg" alt="Hand posing with rings 1">
+          <img src="/static/photos/hand-3.jpg" alt="Hand posing with rings 2">
+          <img src="/static/photos/hand4.jpg" alt="Hand posing with rings 3">
+        </div>
+       
+        <div class="text-card">
+          <h2>Merchandise</h2>
+        <p class="paragraph-content">
+          Aydin sells sterling silver rings.
+          These come in silver & gold plated varieties.
+          Sizes range from 5 to 13.
+          Adjustable rings are available too!
+          Styles vary and are updated every few months to reflect current trends.
+        </p>
+        </div>
+      </div>
+
+      <div class="Calendar" id="Cal">
+  
+        <div class="General-Schedule">
+          <h2> Where to find Aydin </h2>
+          <p class="paragraph-content-condense">
+            <strong>Saturdays (April - November):</strong> 
+            <a class="link" href="https://maps.app.goo.gl/Hds8b9itwScs4nNo6" rel="noreferrer">Bleecker St. & Carmine St. (Our Lady of Pompei Church)</a>
+          </p>
+          <p class="paragraph-content-condense">
+            <strong>Sundays (Year-round, except Christmas):</strong>
+          <a class="link" href="https://grandbazaarnyc.org" rel="noreferrer">Grand Bazaar NYC</a>
+          </p>
+          <p class="paragraph-content-condense">
+            <strong>Dynamic schedule, including street fairs and seasonal changes, see calendar.</strong>
+          </p>
+        
+        <p class="caveat"><em>Attendance dates on calendar are subject to change without notice.</em></p>
+        </div>
+        <div class="Embedded-Calendar">
+          <iframe src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=America%2FNew_York&showPrint=0&src=YXlkaW4uZ3VsZXIxOTcwQGdtYWlsLmNvbQ&src=ZW4udXNhI2hvbGlkYXlAZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29t&color=%237cb342&color=%234285f4" style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
+        </div>
+        
+      </div>
+      
+    </div>
+
+    <hr>
+    <div class="footer">
+      <p>Aydin Guler Imports &copy; 2026 </p>
+    </div>
+  </body>
+</html>

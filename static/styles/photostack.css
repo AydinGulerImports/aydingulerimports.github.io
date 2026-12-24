@@ -1,0 +1,72 @@
+.photo-stack {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 3;      /* height now scales with width */
+    max-width: 28rem;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    perspective: 1000px;
+}
+
+.photo-stack img {
+    position: absolute;
+
+    width: auto;
+    height: auto;
+    max-width: 85%;      /* limits instead of fixed sizes */
+    max-height: 90%;     /* keeps the photo's own proportions */
+
+    object-fit: contain;
+    border-radius: 10px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+
+    transition:
+        transform 0.8s ease,
+        opacity 0.8s ease;
+
+    /* Prevent images from overflowing their grid area */
+    max-width: 100%;
+}
+
+/* Front image */
+.photo-stack img:nth-child(1) {
+    z-index: 3;
+    transform: rotate(-2deg) translate(0, 0);
+}
+
+/* Middle image */
+.photo-stack img:nth-child(2) {
+    z-index: 2;
+    transform: rotate(4deg) translate(8px, -5px) scale(0.97);
+}
+
+/* Back image */
+.photo-stack img:nth-child(3) {
+    z-index: 1;
+    transform: rotate(-6deg) translate(-8px, -10px) scale(0.94);
+}
+
+/* Keep additional images hidden behind the stack */
+.photo-stack img:nth-child(n+4) {
+    opacity: 0;
+    z-index: 0;
+}
+
+/* Image currently transitioning out */
+.photo-stack img.leaving {
+    transform: translateX(120%) rotate(15deg);
+    opacity: 0;
+}
+
+
+@media (max-width: 768px) {
+  .Merchandise {
+    grid-template-columns: minmax(0, 1fr);   /* photos above text */
+    overflow-x: clip;   /* stops the swipe-out animation causing sideways scroll */
+  }
+}

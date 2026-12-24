@@ -1,0 +1,24 @@
+.title-photo-overlay {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 20rem;           /* fixed width, never shrinks or grows */
+  min-height: 14rem;         /* the taller photo area */
+  padding: 2rem;
+  box-sizing: border-box;
+
+  background-image: url("/static/photos/grandbazaar.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.title-photo-overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.55);
+  z-index: -1;
+}
+

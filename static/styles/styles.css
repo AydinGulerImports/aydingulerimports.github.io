@@ -1,0 +1,196 @@
+/* 
+Author: Ilay Guler
+Description: CSS for index.html. 
+            Contains styles for the main page, including the navigation bar, headings, rows, paragraphs, and footer.
+*/
+html {
+  scroll-behavior: smooth;
+}
+
+.Main-Bar {
+  display: flex;
+  flex-direction: row;
+  max-width: 70%;
+  margin: 0 auto;
+  padding: 0 3rem;
+}
+
+
+h1 {
+  margin-right: 10rem;
+  margin-bottom:0;
+}
+ul {
+  display: flex;
+  flex-direction: row;
+  font-size: 1.5em;
+}
+
+ul, a {
+  text-decoration: none;
+  color: black;
+}
+
+.link {
+  text-decoration: underline;
+  color: blue;
+}
+
+li {
+  list-style-type: none;
+  margin-right: 5rem;
+}
+
+h2 {
+  width: 20rem;       /* pick a width that fits your longest heading */
+  flex-shrink: 1;     /* stops flexbox from squeezing it narrower */
+  margin-right: 0;    /* the fixed width now controls the spacing */
+}
+body {
+  font-family: 'Thasadith', sans-serif;
+}
+
+.title-card {
+  display: flex;
+  flex-direction: column;
+ 
+}
+.sub-title-card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 0;
+  margin-left: 3rem;
+  margin-right: 0;
+}
+.sub-title-card h1{
+  padding: 0;
+  margin-right: 0;
+  min-width: 0;
+}
+.sub-title-card img {
+  padding-left: 0;
+  margin-left:0;
+  width: 3rem;
+  height: 3rem;
+}
+
+
+.Big-Parent {
+  display: flex;
+  flex-direction: column;
+  max-width: 70rem;      /* pick a width that suits your content */
+  margin: 0 auto;        /* centers the block horizontally */
+  padding: 0 3rem;       /* even padding on both sides instead of left only */
+}
+
+.text-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.photo-card {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.paragraph-content {
+  font-size: 1.2em;
+  width: 100%;
+  min-height: 10rem;
+  box-sizing: border-box;
+}
+.paragraph-content-condense {
+  width: 30rem;
+}
+
+.section-photo {
+  width: 100%;
+  height: 22rem;
+  object-fit: contain;
+  display: block;
+  min-width: 0;
+}
+
+.Biography,
+.Merchandise,
+.Calendar {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  width: 100%;
+}
+
+
+.General-Schedule {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;   /* was: center */
+}
+
+.caveat {
+  width: 30rem;
+}
+
+.footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+
+}
+.Embedded-Calendar iframe {
+  display: block;
+  width: 100%;
+  height: 400px;
+}
+
+/* Phone rules */
+@media (max-width: 768px) {
+  .Main-Bar {
+    flex-direction: column;   /* title on top, links underneath */
+    align-items: center;
+    max-width: 100%;          /* was 70% */
+    padding: 0 1rem;          /* was 3rem */
+    box-sizing: border-box;
+  }
+
+  .Main-Bar h1 {
+    margin-right: 0;          /* was 10rem */
+    font-size: clamp(1.5rem, 7vw, 2rem);
+    text-align: center;
+  }
+
+  .Main-Bar ul {
+    flex-wrap: wrap;          /* wrap instead of overflowing */
+    justify-content: center;
+    gap: 0.5rem 1.25rem;      /* row gap, column gap */
+    padding: 0;               /* removes the default left indent */
+    font-size: clamp(1rem, 4vw, 1.5rem);
+  }
+
+  .Main-Bar li {
+    margin-right: 0;          /* was 5rem; gap handles spacing now */
+  }
+}
+
+@media (max-width: 768px) {
+  .Calendar {
+    grid-template-columns: minmax(0, 1fr);   /* one column */
+  }
+
+  .Calendar .paragraph-content-condense,
+  .Calendar .caveat {
+    width: auto;                             /* was 30rem */
+  }
+
+  .Calendar h2 {
+    width: auto;                             /* was 20rem */
+  }
+}
